@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATM App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="atm-chassis">
+      <div class="atm-header">
+        <span class="logo-circle"></span>
+        <h1>Code Bank</h1>
+      </div>
+      <div class="screen-bezel">
+        <div class="atm-screen" id="atm-screen">
+          <div class="screen-content" id="screen-content">
+            <h2>Welcome</h2>
+            <p>Please enter your PIN:</p>
+            <p class="input-display" id="input-display">_</p>
+          </div>
+        </div>
+      </div>
+      <div class="keypad-area">
+        <div class="numpad">
+          <button class="num-key">1</button>
+          <button class="num-key">2</button>
+          <button class="num-key">3</button>
+          <button class="num-key">4</button>
+          <button class="num-key">5</button>
+          <button class="num-key">6</button>
+          <button class="num-key">7</button>
+          <button class="num-key">8</button>
+          <button class="num-key">9</button>
+          <div class="spacer"></div>
+          <button class="num-key">0</button>
+          <div class="spacer"></div>
+        </div>
+        <div class="action-pad">
+          <button class="action-key cancel">CANCEL</button>
+          <button class="action-key clear">CLEAR</button>
+          <button class="action-key enter">ENTER</button>
+        </div>
+      </div>
+      <div class="hardware-slots">
+        <div class="card-slot">
+          <div class="slot-light glow-green"></div>
+          <div class="slot-opening"></div>
+        </div>
+        <div class="cash-dispenser">
+          <div class="dispenser-opening"></div>
+        </div>
+      </div>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
